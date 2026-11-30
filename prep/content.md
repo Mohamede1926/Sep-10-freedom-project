@@ -38,7 +38,7 @@ Topic: **X**
  *  This is a really good 
 ## Part B: possible future technology
  
-* DUAL LUCID DREAMS
+* DUAL LUCID DREAMS 
  * A device that connects you and the other persons dreams.
  * This device also helps you both lucid dream so you guys can have full control of your dreams .
  * You guys can rest and recover in the real world but also have fun while sleeping.
