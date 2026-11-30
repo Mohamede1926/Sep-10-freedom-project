@@ -39,19 +39,19 @@ Topic: **X**
 ## Part B: possible future technology
  
 * DUAL LUCID DREAMS 
- * A device that connects you and the other persons dreams.
- * This device also helps you both lucid dream so you guys can have full control of your dreams .
- * You guys can rest and recover in the real world but also have fun while sleeping.
+  * A device that connects you and the other persons dreams.
+  * This device also helps you both lucid dream so you guys can have full control of your dreams .
+  * You guys can rest and recover in the real world but also have fun while sleeping.
 
 * DREAM BROADCASTER
- * This device can get people to view your dream 
- * The dream will be put on a screen 
- * There will also be volume to the dream depending on weather or not you thought of it
- * Scientists can study the way the brain tests your emotional responses with situations in real time
+  * This device can get people to view your dream 
+  * The dream will be put on a screen 
+  * There will also be volume to the dream depending on weather or not you thought of it
+  * Scientists can study the way the brain tests your emotional responses with situations in real time
 
 * SLEEP COMMUNICATOR TO THE REAL WORLD
- * People such as scientists can use technology to help see how your brain reacts when talked to during sleep.
- * you may be able to have a conversation with them while stuck in the coma
- * They can encourage you to wake up from the coma if you don't have the will to live
- * you can talk to people from the real world as your sleeping from your brain during a dream
+  * People such as scientists can use technology to help see how your brain reacts when talked to during sleep.
+  * you may be able to have a conversation with them while stuck in the coma
+  * They can encourage you to wake up from the coma if you don't have the will to live
+  * you can talk to people from the real world as your sleeping from your brain during a dream
   
