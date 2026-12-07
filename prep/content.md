@@ -5,7 +5,7 @@ Topic: **X**
 * Text
 * Text
 
-## Part A: existing technology
+## Existing Technology
 
 ##### Software
 * First Google search:"Sleeping Apps"
